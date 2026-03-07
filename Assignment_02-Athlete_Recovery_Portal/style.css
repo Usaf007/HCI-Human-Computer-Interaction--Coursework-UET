@@ -1,0 +1,478 @@
+:root {
+    --primary-teal: #00A896;
+    --light-teal: #E5F6F4;
+    --bg-color: #F4F7F9;
+    --text-dark: #111111;
+    --text-muted: #888888;
+    --card-bg: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    overflow-x: hidden;
+}
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR --- */
+.sidebar {
+    width: 250px;
+    background-color: var(--card-bg);
+    padding: 20px 0;
+    border-right: 1px solid #EAEAEA;
+}
+
+.logo {
+    padding: 0 20px 30px;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.nav-item {
+    padding: 15px 20px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.95rem;
+}
+
+.nav-item i {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    width: 20px;
+    text-align: center;
+}
+
+.nav-item.active {
+    background-color: var(--primary-teal);
+    color: white;
+    border-radius: 8px;
+    margin: 0 15px;
+    padding: 15px;
+}
+
+.nav-item.active i {
+    color: white;
+}
+
+/* --- MAIN CONTENT --- */
+.main-content {
+    flex: 1;
+    padding: 30px 40px;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.search-bar {
+    background-color: #E8ECEF;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 350px;
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%;
+    font-size: 0.95rem;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.avatar-small {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.welcome-text {
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+/* --- GRID LAYOUT --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #F0F0F0;
+}
+
+.card-header {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+    text-transform: uppercase;
+}
+
+/* --- PROFILE CARD --- */
+.profile-card {
+    display: flex;
+    gap: 20px;
+}
+
+.profile-img {
+    width: 160px;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.profile-details h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.profile-details .subtitle {
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #EAEAEA;
+    padding-bottom: 10px;
+}
+
+.profile-details p {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+/* --- RECOVERY PROGRESS BAR CHART --- */
+.progress-container {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    height: 160px;
+}
+
+.circular-progress {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: conic-gradient(var(--primary-teal) 72%, #E0E0E0 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.inner-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.percentage {
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.inner-circle .label {
+    font-size: 0.55rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.bar-chart {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    justify-content: space-between;
+    height: 100%;
+    padding-bottom: 45px;
+}
+
+.bar-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    position: relative;
+    height: 100%;
+    justify-content: flex-end;
+}
+
+.bar {
+    width: 40px;
+    border-radius: 6px;
+    background-color: var(--primary-teal);
+}
+
+.bar.orange {
+    background-color: #F89646;
+}
+
+.bar.light {
+    background-color: #8FD8D0;
+}
+
+.bar-step-1 {
+    height: 30%;
+}
+
+.bar-step-2 {
+    height: 50%;
+}
+
+.bar-step-3 {
+    height: 65%;
+}
+
+.bar-step-4 {
+    height: 80%;
+}
+
+.bar-step-5 {
+    height: 100%;
+}
+
+.step-label {
+    position: absolute;
+    bottom: -45px;
+    font-size: 0.55rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--text-muted);
+    line-height: 1.2;
+    width: 100%;
+}
+
+/* --- EXERCISE CHECKLIST RINGS --- */
+.exercise-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.exercise-item {
+    display: flex;
+    align-items: center;
+    background-color: #F8FBFC;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #EDF4F5;
+}
+
+.icon-box {
+    background-color: var(--light-teal);
+    color: var(--primary-teal);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 1.4rem;
+    margin-right: 15px;
+}
+
+.ex-details {
+    flex: 1;
+}
+
+.ex-details h4 {
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.ex-details p {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.mini-progress-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: 20px;
+}
+
+.exercise-faded-icon {
+    color: #BBB;
+    font-size: 1rem;
+}
+
+.mini-ring {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.6rem;
+    font-weight: 800;
+}
+
+.ring-100 {
+    background-color: var(--primary-teal);
+    color: white;
+}
+
+.ring-33 {
+    background: conic-gradient(var(--primary-teal) 120deg, #E0E0E0 0deg);
+    position: relative;
+}
+
+.ring-33::after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    background-color: #F8FBFC;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.status {
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--primary-teal);
+    width: 100px;
+    text-align: right;
+}
+
+.pending .status {
+    color: #A0A0A0;
+}
+
+/* --- APPOINTMENT CARD (UI ADJUSTMENT) --- */
+/* --- APPOINTMENT CARD (EXACT UI MATCH) --- */
+.appointment-box {
+    background: #F8FBFC;
+    border: 1px solid #EDF4F5;
+    border-radius: 10px;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    /* Aligns items vertically in the center of the box */
+}
+
+/* Vertical Stack for the Date Info */
+.date-section-vertical {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 80px;
+}
+
+.day-month {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #111;
+    text-transform: uppercase;
+}
+
+.date-large {
+    font-size: 3rem;
+    /* Very bold and large as requested */
+    font-weight: 800;
+    line-height: 1;
+    margin: 2px 0;
+    color: #111;
+}
+
+.time-small {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.vertical-divider {
+    width: 2px;
+    height: 60px;
+    /* Taller divider for the vertical stack */
+    background: #EAEAEA;
+    margin: 0 25px;
+}
+
+/* Info Section Styling */
+.appt-type {
+    font-size: 0.95rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.therapist {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.therapist img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.loc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.loc i {
+    margin-right: 5px;
+    color: #999;
+}
