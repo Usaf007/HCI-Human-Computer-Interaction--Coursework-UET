@@ -1,5 +1,5 @@
 # 🏥 Athlete Recovery & Rehab Portal
-### HCI Assignment #02 - Department of Software Engineering, UET Mardan
+### HCI Assignment #02 - Department of Computer Software Engineering, UET Mardan
 
 A high-fidelity health informatics dashboard designed for professional athletes to track musculoskeletal recovery. This project demonstrates the application of **Human-Computer Interaction (HCI)** principles in a medical software context.
 
@@ -19,7 +19,7 @@ This portal bridges the gap between complex clinical physiotherapy data and user
 ## 📁 Repository Structure
 * `/index.html` - Core structure and semantic HTML of the dashboard.
 * `/style.css` - External stylesheet containing Flexbox and Grid layouts.
-* `/design_mockup.png` - The original Figma design blueprint (Task 1).
+* `/design_mockup.jpg` - The original Figma design blueprint (Task 1).
 * `/liam.png`, `/sarah.png`, `/logo.png` - Image assets for the profile and branding.
 
 ## 👤 Author
