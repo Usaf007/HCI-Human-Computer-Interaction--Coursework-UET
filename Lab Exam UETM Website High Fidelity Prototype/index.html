@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UET Mardan | High-Fidelity Prototype</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80') center/cover;
+        }
+        /* INTENTIONAL FLAW 2: Inconsistent button styling */
+        .weird-button {
+            background-color: #ff00ff;
+            border-radius: 0px;
+            color: yellow;
+            font-family: "Comic Sans MS", cursive, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans relative">
+
+    <!-- INTENTIONAL FLAW 3: Annoying sticky banner with NO close button (Violates User Control & Freedom) -->
+    <div class="fixed bottom-0 w-full bg-red-600 text-white text-center py-3 z-50 shadow-lg font-bold text-lg border-t-4 border-yellow-400">
+         ADMISSIONS OPEN FALL 2026 - HURRY UP AND APPLY NOW! 
+        <!-- Notice there is no "X" button to close this banner -->
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="bg-slate-900 text-white shadow-md sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-yellow-500 rounded flex items-center justify-center text-slate-900 font-bold text-xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span class="font-bold text-2xl tracking-wider">UET MARDAN</span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm font-medium">
+                    <a href="#" class="text-yellow-400 hover:text-yellow-300 transition border-b-2 border-yellow-400 pb-1">Home</a>
+                    <a href="#departments" class="hover:text-yellow-400 transition">Department Section</a>
+                    <a href="#academics" class="hover:text-yellow-400 transition">Academics</a>
+                    <a href="#qec" class="hover:text-yellow-400 transition">QEC</a>
+                    <a href="#news" class="hover:text-yellow-400 transition">News</a>
+                    <a href="#contact" class="bg-yellow-500 text-slate-900 px-4 py-2 rounded font-bold hover:bg-yellow-400 transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner/Hero Section -->
+    <header class="hero-bg text-white h-[500px] flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">Empowering the Future <br><span class="text-yellow-400">Through Technology</span></h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl text-gray-200">A premier public sector engineering university recognized by HEC and PEC, dedicated to excellence in education and research.</p>
+            <div class="flex gap-4 justify-center md:justify-start">
+                <a href="#" class="bg-yellow-500 text-slate-900 px-8 py-3 rounded shadow-lg font-bold hover:bg-yellow-400 transition">Apply Online</a>
+                <a href="#" class="border-2 border-white text-white px-8 py-3 rounded shadow-lg font-bold hover:bg-white hover:text-slate-900 transition">Explore Programs</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Department Section -->
+    <section id="departments" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-slate-900 border-b-4 border-yellow-500 inline-block pb-2">Academic Departments</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Cards -->
+            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center border-t-4 border-slate-900">
+                <i class="fa-solid fa-microchip text-4xl text-yellow-500 mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Electrical Engineering</h3>
+                <p class="text-gray-600 text-sm">Power, Electronics, and Communication systems.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center border-t-4 border-slate-900">
+                <i class="fa-solid fa-laptop-code text-4xl text-yellow-500 mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Software Engineering</h3>
+                <p class="text-gray-600 text-sm">Modern software development and architecture.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center border-t-4 border-slate-900">
+                <i class="fa-solid fa-satellite-dish text-4xl text-yellow-500 mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Telecommunication</h3>
+                <p class="text-gray-600 text-sm">Next-gen networks and signal processing.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center border-t-4 border-slate-900">
+                <i class="fa-solid fa-brain text-4xl text-yellow-500 mb-4"></i>
+                <h3 class="font-bold text-lg mb-2">Artificial Intelligence</h3>
+                <p class="text-gray-600 text-sm">Machine learning and intelligent systems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 border-b-4 border-yellow-500 inline-block pb-2">Academics Overview</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="p-6 border-2 border-gray-100 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-slate-900">Undergraduate</h3>
+                    <p class="text-gray-600 mb-4">Explore our BS engineering and non-engineering programs.</p>
+                    <a href="#" class="text-yellow-600 font-bold hover:underline">View Programs <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="p-6 border-2 border-gray-100 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-slate-900">Postgraduate</h3>
+                    <p class="text-gray-600 mb-4">Advance your career with MS and PhD degree offerings.</p>
+                    <a href="#" class="text-yellow-600 font-bold hover:underline">View Programs <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="p-6 border-2 border-gray-100 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-xl mb-3 text-slate-900">Academic Calendar</h3>
+                    <p class="text-gray-600 mb-4">Stay updated with important semester dates and events.</p>
+                    <a href="#" class="text-yellow-600 font-bold hover:underline">View Calendar <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QEC Section -->
+    <section id="qec" class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-2/3">
+                <h2 class="text-3xl font-bold text-white mb-4 border-b-4 border-yellow-500 inline-block pb-2">Quality Enhancement Cell (QEC)</h2>
+                <p class="text-gray-300 text-lg mb-4">UET Mardan is committed to maintaining the highest standards of education. The QEC ensures continuous quality improvement and adherence to HEC guidelines across all academic and administrative departments.</p>
+                <ul class="list-disc list-inside text-yellow-400 space-y-2">
+                    <li><span class="text-gray-300">Self Assessment Reports (SARs)</span></li>
+                    <li><span class="text-gray-300">Faculty & Course Evaluations</span></li>
+                    <li><span class="text-gray-300">HEC Accreditation Compliance</span></li>
+                </ul>
+            </div>
+            <div class="md:w-1/3 flex justify-center">
+                <div class="w-48 h-48 bg-slate-800 rounded-full border-4 border-yellow-500 flex items-center justify-center shadow-2xl">
+                    <i class="fa-solid fa-medal text-6xl text-yellow-500"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-16 bg-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-slate-900 mb-8 border-b-4 border-yellow-500 inline-block pb-2">News & Notifications</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-4 rounded shadow flex justify-between items-center border-l-4 border-yellow-500">
+                    <div>
+                        <span class="text-xs font-bold text-gray-500">06 May 2026</span>
+                        <h4 class="font-bold text-lg">Auction Notice for University Transport</h4>
+                    </div>
+                    <button class="bg-slate-900 text-white px-4 py-2 rounded text-sm hover:bg-slate-800">Read More</button>
+                </div>
+                <div class="bg-white p-4 rounded shadow flex justify-between items-center border-l-4 border-yellow-500">
+                    <div>
+                        <span class="text-xs font-bold text-gray-500">05 May 2026</span>
+                        <h4 class="font-bold text-lg">Meeting Minutes for ERP Solution Deployment</h4>
+                    </div>
+                    <!-- INTENTIONAL FLAW 2: Violates Consistency and Standards. Button looks completely different from the rest of the site -->
+                    <button class="weird-button px-4 py-2 text-sm">Click here!!!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-32">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-6 border-b-4 border-yellow-500 inline-block pb-2">Contact Us</h2>
+                <div class="space-y-4 text-gray-700">
+                    <p><i class="fa-solid fa-location-dot w-6 text-slate-900"></i> Charsadda Road, 23200 Mardan KPK</p>
+                    <p><i class="fa-solid fa-phone w-6 text-slate-900"></i> +92-937-9230295</p>
+                    <p><i class="fa-solid fa-envelope w-6 text-slate-900"></i> info@uetmardan.edu.pk</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded shadow-lg border-t-4 border-slate-900">
+                <form onsubmit="event.preventDefault(); /* INTENTIONAL FLAW 1: No feedback on submission */">
+                    <div class="mb-4">
+                        <label class="block text-sm font-bold mb-2">Name</label>
+                        <input type="text" class="w-full border p-2 rounded" placeholder="Your Name">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-sm font-bold mb-2">Email</label>
+                        <input type="email" class="w-full border p-2 rounded" placeholder="Your Email">
+                    </div>
+                    <!-- INTENTIONAL FLAW 1: Violates System Status. Button has no hover state, and gives no success/error message when clicked -->
+                    <button type="submit" class="bg-gray-400 text-white px-6 py-2 rounded cursor-default">Send Message</button>
+                    <p class="text-xs text-gray-400 mt-2">Note: Button intentionally lacks feedback for HCI evaluation.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
